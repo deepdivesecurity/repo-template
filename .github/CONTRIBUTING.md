@@ -41,8 +41,7 @@ Lorem ipsum...
 ## <a name="commit"></a> Git Commit Guidelines
 
 ### Commit message format
-
-Lorem ipsum...
+- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ## Running tests
 
