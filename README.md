@@ -17,7 +17,8 @@
 </div>
 
 <!-- BADGES -->
-[![CI](https://github.com/deepdivesecurity/repo-template/actions/workflows/ci.yml/badge.svg)](https://github.com/deepdivesecurity/{REPO}/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql)
+[![Release Please](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml)
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
@@ -57,7 +58,7 @@ See the [open issues](https://github.com/deepdivesecurity/repo-template/issues) 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Additional Documentation/References
-- N/A
+- googleapis. (Dec 30, 2026). Release Please. https://github.com/googleapis/release-please.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
