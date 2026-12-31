@@ -3,7 +3,7 @@
   "include-component-in-tag": false,
   "packages": {
     ".": {
-      "release-type": ""
+      "release-type": "simple"
     }
   }
 }
