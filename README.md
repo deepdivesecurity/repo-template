@@ -14,11 +14,11 @@
     &middot;
     <a href="https://github.com/deepdivesecurity/repo-template/issues/new?labels=enhancement&template=02-feature-request.yml">Request Feature</a>
   </p>
-</div>
 
-<!-- BADGES -->
-[![CodeQL](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql)
-[![Release Please](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml)
+  <!-- BADGES -->
+  [![CodeQL](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/github-code-scanning/codeql)
+  [![Release Please](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml/badge.svg)](https://github.com/deepdivesecurity/repo-template/actions/workflows/release-please.yml)
+</div>
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
