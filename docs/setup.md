@@ -34,9 +34,9 @@ GitHub template repositories do not copy over repository settings - these must b
     find . -path '*/.git' -prune -o -type f -exec env LC_ALL=C sed -i '' 's/repo-template/{YOUR-REPO-NAME-HERE}/g' {} +
     ```
 
-2. Replace all occurences of `TestUsername` by running the following after replacing `{YOUR-USERNAME-HERE}` with your GitHub username:
+2. Replace all occurences of `deepdivesecurity` by running the following after replacing `{YOUR-USERNAME-HERE}` with your GitHub username:
     ```sh
-    find . -path '*/.git' -prune -o -type f -exec env LC_ALL=C sed -i '' 's/TestUsername/{YOUR-USERNAME-HERE}/g' {} +
+    find . -path '*/.git' -prune -o -type f -exec env LC_ALL=C sed -i '' 's/deepdivesecurity/{YOUR-USERNAME-HERE}/g' {} +
     ```
 
 3. Update `README.md` to support your own project.
