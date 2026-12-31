@@ -44,6 +44,8 @@ repo-template is a GitHub repo template aimed at providing the initial starting 
    cd repo-template
    ```
 
+3. Follow remaining instructions at [docs/setup.md](docs/setup.md)
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Usage
