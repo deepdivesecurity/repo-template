@@ -29,7 +29,31 @@ GitHub template repositories do not copy over repository settings - these must b
 - Confirm `Push Protection` is on
 
 ## File Changes
-- TODO: Provide command users can run to replace all project-specific naming across the repo
+1. Replace all occurrences of `repo-template` by running the following after replacing `{YOUR-REPO-NAME-HERE}` with your GitHub repo name:
+    ```sh
+    find . -path '*/.git' -prune -o -type f -exec env LC_ALL=C sed -i '' 's/repo-template/{YOUR-REPO-NAME-HERE}/g' {} +
+    ```
+
+2. Replace all occurences of `TestUsername` by running the following after replacing `{YOUR-USERNAME-HERE}` with your GitHub username:
+    ```sh
+    find . -path '*/.git' -prune -o -type f -exec env LC_ALL=C sed -i '' 's/TestUsername/{YOUR-USERNAME-HERE}/g' {} +
+    ```
+
+3. Update `README.md` to support your own project.
+
+4. Replace `assets/images/logo.png` with your own logo.
+
+5. Update `AGENTS.md` to support your own use cases.
+
+6. Clear `CHANGELOG.md`.
+
+7. Update `release-please-config.json` & `.release-please-manifest.json` for your project's setup.
+
+7. Update `.github/CONTRIBUTING.md` with your own project's contribution requirements.
+
+8. Optional: Update `.github/SECURITY.md` if required to match your project's setup (e.g. DAST scanning; etc.).
+
+9. Optional: Update `.pre-commit-config.yaml` for your own project's requirements.
 
 ## GitHub Actions
 ### Release Please
