@@ -86,5 +86,5 @@ Either:
         - Click New key
         - Save the .pem file
     - Create repository secrets
-        - Save the App ID from Settings > Developer settings > GitHub Apps > Your_APP > General into a repository secret `RELEASE_PLEASE_APP_ID`
-        - Save the .pem file contents from the previous step into a repository secret `RELEASE_PLEASE_APP_PRIVATE_KEY`
+        - Save the App ID from Settings > Developer settings > GitHub Apps > Your_APP > General as a repository secret `RELEASE_PLEASE_APP_ID`
+        - Save the .pem file contents from the previous step as a repository secret `RELEASE_PLEASE_APP_PRIVATE_KEY`
